@@ -1,4 +1,4 @@
-# Day 6 PLUS – API Tests with Pytest
+API Tests with Pytest
 
 This is a learning project created to practice API testing in Python using Pytest.
 
